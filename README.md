@@ -2,10 +2,23 @@
 
 这是一套约 60.1 × 90.0 mm 的四层 PCB 艺术板，包含 NFC 和纯装饰两个版本。工程使用嘉立创 EDA 专业版。
 
-| 文件 | 说明 |
+## 下载工程
+
+| 下载 | 说明 |
 | --- | --- |
-| [凌波丽-NFC.epro2](凌波丽-NFC.epro2) | 含 PCB NFC 线圈、两脚 NFC 芯片焊盘和 0805 LED 焊盘 |
-| [凌波丽-无.epro2](凌波丽-无.epro2) | 纯装饰版，省去 NFC 线圈及相关元件 |
+| [凌波丽-NFC.epro2](https://raw.githubusercontent.com/SAKIKO-NIKO/rei-pcb/main/%E5%87%8C%E6%B3%A2%E4%B8%BD-NFC.epro2) | 含 PCB NFC 线圈、两脚 NFC 芯片焊盘和 0805 LED 焊盘 |
+| [凌波丽-无.epro2](https://raw.githubusercontent.com/SAKIKO-NIKO/rei-pcb/main/%E5%87%8C%E6%B3%A2%E4%B8%BD-%E6%97%A0.epro2) | 纯装饰版，省去 NFC 线圈及相关元件 |
+| [下载整个仓库 ZIP](https://github.com/SAKIKO-NIKO/rei-pcb/archive/refs/heads/main.zip) | 包含两个工程和正反面预览图。下载后先解压 |
+
+在 GitHub 的 `.epro2` 文件页面，也可以点 **View raw** 或右上角的下载图标。保存工程文件后，用嘉立创 EDA 专业版导入。
+
+## PCB 正反面预览
+
+以下为 NFC 版工程的外观渲染。
+
+| 正面 | 背面 |
+| :---: | :---: |
+| <img src="images/pcb-front.png" alt="凌波丽 NFC PCB 正面" width="320"> | <img src="images/pcb-back.png" alt="凌波丽 NFC PCB 背面" width="320"> |
 
 ## 查看和打样
 
